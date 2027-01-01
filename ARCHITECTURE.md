@@ -5,7 +5,7 @@ The game is one web page. There is no account, and playing alone needs no server
 ```mermaid
 flowchart TD
   I[Keyboard, mouse, touch] --> R[Rules<br/>orders, cooking, money, days]
-  N[Tuning numbers<br/>one file] --> R
+  N[Tuning numbers<br/>two files] --> R
   R <--> S[Save<br/>in the browser]
   R --> W[World<br/>kitchen, street, people]
   R --> H[Screens<br/>HTML and CSS]
@@ -18,11 +18,11 @@ flowchart TD
 
 **Rules.** What a customer wants, what is on the grill, what the tray looks like, what the day cost. Food goes one way: the rules tell the world "three glizzies left" and the world shows three. The line is the exception. The rules walk each customer up to the window themselves.
 
-**Tuning.** Prices, timers, patience and difficulty sit in one file. Balancing the game means changing numbers there and sending the bots out again.
+**Tuning.** Prices, timers, patience and difficulty sit in one file. What each upgrade and worker does sits in a second one. Balancing the game means changing numbers there and sending the bots out again.
 
 **World.** Two scenes drawn into one picture. The street is one, baked from map data ahead of time, with its own sun, its own traffic and light that changes through the day. The kitchen you stand in is the other, with its own lamps. The serving window is where they meet.
 
-**People.** Each customer is a single skinned mesh with body, clothes, face and outline baked together, so a person costs one draw call plus two for the patience bar. Looks are dealt out like cards, so the same look never comes up twice in a row.
+**People.** Each customer is a single skinned mesh with body, clothes and face baked together, so a person costs one draw call plus two for the patience bar. Looks are dealt out like cards, so the same look never comes up twice in a row.
 
 **Voices.** Orders are put together from short clips, the way a train station builds its announcements. One voice can say every order from a small set of lines. The clips are packed into one file per voice and are roughly 1.4 MB each.
 
@@ -64,7 +64,7 @@ There is a setting that makes the words bigger. On the smallest screens it also 
 
 ## Testing
 
-- 677 yes or no checks in 28 groups. Each group runs in a fresh page with its own save.
+- 715 yes or no checks in 28 groups. Each group runs in a fresh page with its own save.
 - 11 screen sizes, from a small phone to a tablet. On each one, every button is checked for being on screen and not under another button.
 - Four bots with different speed and different odds of a mistake. In the last round the two middle ones were still open when their runs stopped at day 60, the fastest made it through day 100, and the slow one lost its truck on day 25.
 - Four real copies of the game in one room, grabbing at the same time, dropping out and coming back.
