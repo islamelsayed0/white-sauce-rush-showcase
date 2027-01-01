@@ -24,7 +24,7 @@ flowchart TD
 
 **People.** Each customer is a single skinned mesh with body, clothes and face baked together, so a person costs one draw call plus two for the patience bar. Looks are dealt out like cards, so the same look never comes up twice in a row.
 
-**Voices.** Orders are put together from short clips, the way a train station builds its announcements. One voice can say every order from a small set of lines. The clips are packed into one file per voice and are roughly 1.4 MB each.
+**Voices.** Orders are put together from short clips, the way a train station builds its announcements. One voice can say every order from a small set of lines. The clips are packed into one file per voice and are roughly 1.4 MB each. They only download when somebody will hear them, and a lost connection just means the game tries again.
 
 **Friends.** The host's game is the only one that decides anything. Everyone else sends what they tried to do, and gets back what happened. Four people can grab the last of the chicken at once and only one gets it. Notes go up as small web requests and come back over one open stream (server sent events). Each bundle has a number, so a retry on bad Wi-Fi never counts twice.
 
@@ -64,7 +64,7 @@ There is a setting that makes the words bigger. On the smallest screens it also 
 
 ## Testing
 
-- 715 yes or no checks in 28 groups. Each group runs in a fresh page with its own save.
+- 742 yes or no checks in 28 groups. Each group runs in a fresh page with its own save.
 - 11 screen sizes, from a small phone to a tablet. On each one, every button is checked for being on screen and not under another button.
 - Four bots with different speed and different odds of a mistake. In the last round the two middle ones were still open when their runs stopped at day 60, the fastest made it through day 100, and the slow one lost its truck on day 25.
 - Four real copies of the game in one room, grabbing at the same time, dropping out and coming back.

@@ -32,7 +32,7 @@ On the street, walk with W, A, S and D. Inside, A and D or the arrow keys move y
 - There are no 3D model files. The truck, the food, the people and the street are all shaped in code.
 - The street comes from OpenStreetMap: 153 buildings and 19 roads around W 45th St and 10th Ave.
 - Up to four people can cook in one truck on the same Wi-Fi. That part runs on a computer at home and is not in the online version yet.
-- 715 automatic checks before a version goes out, plus bots that play up to 100 days to see if the money still works.
+- 742 automatic checks before a version goes out, plus bots that play up to 100 days to see if the money still works.
 
 [ARCHITECTURE.md](ARCHITECTURE.md) goes through the parts, the decisions, and three bugs that taught me something.
 
